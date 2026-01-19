@@ -1,5 +1,4 @@
 ﻿/*********************************************************************
-    PROGRAMME	:	Blocxors Final Project: Player Movement
 
     OUTLINE		:	This program controls the player movement, it dosnt
                     allow for player to move when it is still respawning
@@ -7,14 +6,7 @@
                     modular. The majority of this program that controls 
                     the motion is imported from :
 
-                    https://blog.susfour.net/memo/unity-script-for-roll-a-rectangular-parallelpiped/
-
-                    and is edited with the guidance of Mr.Yung. 
-
-    PROGRAMMER	:	Saikrishna Tadepalli, Poojiths Bejugama, Hazik Amin
-
-    DATE		:	December 20th 2019
-**********************************************************************/
+                ***************************/
 
 using System.Collections;
 using System.Collections.Generic;

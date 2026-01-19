@@ -1,4 +1,4 @@
-﻿/*********************************************************************
+﻿/*
     PROGRAMME	:	Blocxors Final Project: Bridge Trigger
 
     OUTLINE		:	This program allows for the bridge trigger to 
@@ -7,10 +7,7 @@
                     the trigger will only respond when the player in 
                     the vertical position is directly above the trigger
 
-    PROGRAMMER	:	Saikrishna Tadepalli, Poojiths Bejugama, Hazik Amin
-
-    DATE		:	December 20th 2019
-**********************************************************************/
+   */
 
 using System.Collections;
 using System.Collections.Generic;

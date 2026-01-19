@@ -1,15 +1,10 @@
-﻿/*********************************************************************
-    PROGRAMME	:	Blocxors Final Project: Bridge Move
-
+﻿/*
     OUTLINE		:	This program controls the movement of the bridge such
                     that the bridge moves up and down when triggered by
                     the trigger using the "direction" variable which can
                     be referenced outside this program
 
-    PROGRAMMER	:	Saikrishna Tadepalli, Poojiths Bejugama, Hazik Amin
-
-    DATE		:	December 20th 2019
-**********************************************************************/
+    */
 
 using System.Collections;
 using System.Collections.Generic;
